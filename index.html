@@ -18,11 +18,19 @@
     <style id="expo-reset">
       /* Type for words placed on a Page: DotGothic16, a pixel typeface for
          both Latin letters and Japanese (SIL Open Font License, see fonts/).
-         It loads only when words are drawn. */
+         Split in two: letters and kana (small), and kanji. Each file loads
+         only when a character in its range is drawn. */
       @font-face {
         font-display: swap;
         font-family: 'ZineHand';
-        src: url('fonts/dotgothic16.woff2') format('woff2');
+        src: url('fonts/dotgothic16-base.woff2') format('woff2');
+        unicode-range: U+0000-33FF, U+A000-F8FF, U+FB00-FFFF;
+      }
+      @font-face {
+        font-display: swap;
+        font-family: 'ZineHand';
+        src: url('fonts/dotgothic16-kanji.woff2') format('woff2');
+        unicode-range: U+3400-9FFF, U+F900-FAFF, U+20000-2FFFF;
       }
       html,
       body {
@@ -143,6 +151,6 @@
         });
       })();
     </script>
-  <script src="/7bam-demo/_expo/static/js/web/index-1b0875a6a853b3b97b22da192ac887de.js" defer></script>
+  <script src="/7bam-demo/_expo/static/js/web/index-7640a2460f50402b187e6098432dd6a4.js" defer></script>
 </body>
 </html>
