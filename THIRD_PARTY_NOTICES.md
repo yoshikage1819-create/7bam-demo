@@ -126,3 +126,9 @@ SOFTWARE.
 - DotGothic16 (`public/fonts/dotgothic16-base.woff2` and `dotgothic16-kanji.woff2`, split by character range), Copyright 2020 The DotGothic16 Project Authors. License text: `public/fonts/DotGothic16-OFL.txt`.
 - Space Mono Bold, Copyright 2016 Google Inc. Used only to draw the label text of the original Sticker set, converted to outlines. License text: `public/fonts/SpaceMono-OFL.txt`.
 - Inter (`public/fonts/inter-latin.woff2`, Latin subset from @fontsource-variable/inter), Copyright 2016 The Inter Project Authors. License text: `public/fonts/Inter-OFL.txt`.
+
+## App icon paper texture
+
+The paper of the app icon (`assets/icon.png`, `assets/adaptive-icon.png` and the
+icons in `public/`) is made from [ambientCG](https://ambientcg.com/) Paper002,
+CC0 1.0 (public domain). No credit is required; it is noted here for clarity.
